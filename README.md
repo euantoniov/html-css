@@ -1,2 +1,2 @@
 # html-css
-curso de html e css do curso em video
+Curso de HTML5 e CSS3 do CursoemVideo
