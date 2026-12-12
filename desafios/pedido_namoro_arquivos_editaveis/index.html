@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quer namorar comigo? ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Quer namorar comigo? ❤️</h1>
+
+    <!-- Coloque a foto de vocês na pasta e nomeie como foto.jpg -->
+    <img class="photo" src="foto.jpg" alt="Nossa foto"
+      onerror="this.style.display='none'; document.getElementById('photoHint').style.display='block';">
+    <p class="photo-hint" id="photoHint" style="display:none">
+      Coloque a foto de vocês nesta pasta com o nome <strong>foto.jpg</strong>.
+    </p>
+
+    <p class="question">Prometo te fazer sorrir todos os dias 🥹💕</p>
+
+    <div class="buttons" id="buttons">
+      <button id="yes">Sim ❤️</button>
+      <button id="no">Não 💔</button>
+    </div>
+
+    <div id="celebration">
+      EU SABIA! 🥹❤️<br>
+      Agora você é oficialmente meu amor! 💖
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

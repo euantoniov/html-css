@@ -1,0 +1,131 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'idroid';
+    src: url(../fontes/idroid.otf) format('opentype');
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    text-decoration-color: black;
+}
+
+#titulo {
+    color: white;
+}
+
+#principal {
+    color: white;
+    text-shadow: black 10px;
+}
+
+#menu {
+    padding: 2px;
+}
+
+#dandroid {
+    display: block;
+    text-align: center;
+}
+
+#irinablok {
+    display: block;
+    text-align: center;
+}
+
+#bugdroid {
+    display: block;
+    text-align: center;
+}
+
+#taprendamais {
+    background-color: rgb(80, 143, 80);
+    padding: 10px;
+    border: solid rgba(0, 0, 0, 0);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+#aprendamais {
+    background-color: rgb(194, 245, 194);
+    border: solid rgba(0, 0, 0, 0);
+    border-radius: 10px;
+    border-top: 0px;
+}
+
+header {
+    text-align: center;
+    padding: 0.1px;
+    background: linear-gradient(to bottom, #39CC7B, #1A5C38);
+    padding: 20px 0px 10px 0px;
+}
+
+nav {
+    text-align: left;
+}
+
+nav > a {
+    color: white;
+    margin: 10px;
+    padding: 12px;
+}
+
+nav > a:hover {
+    background-color: rgb(142, 233, 142);
+    border-radius: 5px;
+}
+
+body {
+    margin: 0px;
+    background-image: linear-gradient(to right, #46E0BE, #90E098);
+}
+
+main {
+    width: 800px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 10px;
+    background-color: white;
+}
+
+main > p {
+    text-indent: 30px;
+}
+
+h1 {
+    font-family: 'idroid';
+    color: green;
+    padding: 2px;
+    margin: 2px;
+}
+
+h2 {
+    font-family: 'idroid';
+    color: green;
+    background: linear-gradient(to right, rgba(0, 128, 0, 0.144), #ffff);
+    margin: 2px;
+}
+
+footer {
+    text-align: center;
+    background-color: green;
+    color: white;
+
+}
+
+ul {
+    list-style: none;
+    columns: 2;
+}
+
+li::before {
+    content: "✔ ";
+    color: green;
+    font-weight: bold;
+}
+
+footer > p {
+    padding: 5px;
+
+}

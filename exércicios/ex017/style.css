@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+h1, h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    /*
+    Medidas absolutas
+    cm, mm, in, px, pt, pc
+
+    Medidas Relativas
+    em, ex, rem, vw, vh, %
+    16px geralmente = 1em
+    */
+    font-size: 1em;
+    font-style: normal; /*italico*/
+    text-decoration: normal; /*sublinhado*/
+    font-weight: normal;
+    /* lighter, normal, bold, bolder */
+}
+
+h1 {
+        font: italic bolder 3em arial, sans-serif;
+}

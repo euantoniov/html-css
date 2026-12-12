@@ -1,0 +1,308 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+    font-family:Montserrat,sans-serif;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-family:"Bebas Neue";
+    font-size:38px;
+    color:#77ff00;
+    letter-spacing:3px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:35px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#77ff00;
+}
+
+/* HERO */
+
+.hero{
+
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url("WhatsApp\ Image\ 2026-08-09\ at\ 01.54.21.jpeg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+}
+
+.hero h1{
+
+    font-family:"Bebas Neue";
+    font-size:95px;
+    letter-spacing:4px;
+}
+
+.hero p{
+
+    font-size:22px;
+    margin:25px 0;
+    color:#ddd;
+}
+
+button{
+
+    background:#77ff00;
+    color:#000;
+
+    border:none;
+
+    padding:16px 45px;
+
+    font-size:18px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:white;
+
+    transform:scale(1.05);
+
+}
+
+/* TITULOS */
+
+section h2{
+
+    font-family:"Bebas Neue";
+
+    text-align:center;
+
+    font-size:55px;
+
+    letter-spacing:2px;
+
+    margin-bottom:50px;
+
+    color:#77ff00;
+
+}
+
+/* CARDS */
+
+.cards{
+
+    padding:100px 8%;
+
+}
+
+.container{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:280px;
+
+    background:#1b1b1b;
+
+    border:1px solid #2d2d2d;
+
+    border-radius:12px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#77ff00;
+
+    box-shadow:0 0 20px rgba(119,255,0,.4);
+
+}
+
+.card span{
+
+    font-size:55px;
+
+}
+
+.card h3{
+
+    margin:20px 0;
+
+    color:#77ff00;
+
+}
+
+/* EQUIPAMENTOS */
+
+.equipamentos{
+
+    padding:80px 8%;
+
+    background:#111;
+
+}
+
+.itens{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.item{
+
+    width:180px;
+
+    background:#1e1e1e;
+
+    padding:25px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.item:hover{
+
+    background:#2d2d2d;
+
+    transform:scale(1.05);
+
+}
+
+.item p{
+
+    margin-top:15px;
+
+}
+
+/* CTA */
+
+.cta{
+
+    padding:100px 8%;
+
+    text-align:center;
+
+}
+
+.cta h2{
+
+    margin-bottom:20px;
+
+}
+
+.cta p{
+
+    margin-bottom:35px;
+
+    color:#ccc;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#000;
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#777;
+
+}
+
+@media(max-width:900px){
+
+.hero h1{
+
+    font-size:65px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+header{
+
+    flex-direction:column;
+
+}
+
+nav{
+
+    margin-top:15px;
+
+}
+
+nav a{
+
+    margin:0 10px;
+
+}
+
+}
